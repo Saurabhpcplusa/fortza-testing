@@ -1,0 +1,1 @@
+Insert into fraud_detection.plan_types (id, name , price, trial, price_id, prod_id, features_id) values (4, "Demo", "Demo",	"Try it free", "price_680277", "prod_73598", 3)
